@@ -4,9 +4,9 @@ Revision ID: 7d2a61f4c9be
 Revises:
 Create Date: 2026-09-02
 
-项目正式交付前将开发阶段的历史迁移合并为该基线。revision ID 沿用原迁移
-链的 head，使已经迁移到 7d2a61f4c9be 的开发数据库无需重复执行建表；全新
-数据库执行 ``alembic upgrade head`` 时会一次创建当前版本的完整结构。
+开发阶段零散的历史迁移已合并为该基线。revision ID 沿用原迁移链的 head，
+使已经迁移到 7d2a61f4c9be 的开发数据库无需重复执行建表；全新数据库执行
+``alembic upgrade head`` 时会一次创建当前版本的完整结构。
 
 该文件是发布基线，不应随模型变化而修改。发布后的结构变化必须新增迁移。
 """
