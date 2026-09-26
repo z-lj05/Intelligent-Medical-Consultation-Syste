@@ -1,0 +1,43 @@
+# ── 依赖与构建产物 ──────────────────────────────────────────
+node_modules/
+dist/
+build/
+.venv/
+venv/
+
+# ── Python ─────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# ── 密钥与本地配置（★ 最重要的一条）────────────────────────
+# Backend/.env 里是真实的 DashScope / DeepSeek key，任何时候都不提交
+.env
+.env.*
+!.env.example
+
+# ── 运行期数据与日志 ────────────────────────────────────────
+logs/
+*.log
+*.db
+*.sqlite3
+
+# ── 下载来的工具二进制（59MB，用时自己拉）────────────────────
+docker-compose-linux-x86_64
+docker-compose-*
+
+# ── 编辑器 / 系统 ───────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# ── 项目说明/部署/面试文档与截图（不入库，本地保留）──────────
+说明.md
+部署文档.md
+面试文档.md
+项目截图/
+CLAUDE.md
+README.md
