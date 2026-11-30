@@ -8,7 +8,7 @@ export default defineConfig({
     port: 3000,
     proxy: {
       '/api': {
-        target: 'http://VM地址:8001',
+        target: 'http://localhost:8001',
         changeOrigin: true,
       },
     },
